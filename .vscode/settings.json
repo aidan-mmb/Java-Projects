@@ -1,5 +1,5 @@
 {
     "java.project.referencedLibraries": [
-        "ICS3U1/arc.jar"
+        "ICS3U1/**/*.jar"
     ]
 }
