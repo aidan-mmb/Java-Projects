@@ -1,0 +1,19 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "RPSGame",
+            "request": "launch",
+            "mainClass": "RPSGame",
+            "projectName": "Java-Projects_baab6ad6"
+        },
+        {
+            "type": "java",
+            "name": "Run Grade 11 CPT",
+            "request": "launch",
+            "mainClass": "CPTAidan",
+            "cwd": "${workspaceFolder}/ICS3U1"
+        }
+    ]
+}
